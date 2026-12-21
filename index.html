@@ -6,6 +6,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Personal Website</title>
 
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 18px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #a9d1ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
 <style>
 * {
     box-sizing: border-box;
@@ -97,7 +116,14 @@ footer {
 
 <div class="container">
 
-    <section class="card">
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#interests">Interests</a>
+    <a href="#goals">Goals</a>
+</nav>
+
+    <section class="card" id="home">
         <p class="subtitle">WELCOME TO MY WORLD</p>
         <h1>Hello, I'm a Dreamer.</h1>
         <h2>你好，欢迎来到我的个人网站。</h2>
@@ -115,7 +141,7 @@ footer {
         </button>
     </section>
 
-    <section class="card">
+    <section class="card" id="about">
         <h2>About Me / 关于我</h2>
         <p>
             I believe that life is about exploring,
@@ -127,7 +153,7 @@ footer {
         </p>
     </section>
 
-    <section class="card">
+    <section class="card" id="interests">
         <h2>My Interests / 我的兴趣</h2>
         <span class="tag">🌍 Travel</span>
         <span class="tag">📚 English</span>
@@ -136,7 +162,7 @@ footer {
         <span class="tag">⚽ Football</span>
     </section>
 
-    <section class="card">
+    <section class="card" id="goals">
         <h2>My Goals / 我的目标</h2>
         <p>01 — Improve my English.</p>
         <p>02 — Learn programming.</p>
