@@ -2,38 +2,154 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <title>我的个人网站</title>
-    <style>
-        body {
-            background: #eef2ff;
-            font-family: Arial;
-            text-align: center;
-            padding: 80px 20px;
-        }
-        .card {
-            background: white;
-            padding: 40px;
-            border-radius: 20px;
-            max-width: 450px;
-            margin: auto;
-        }
-        h1 {
-            color: #3344aa;
-        }
-        p {
-            color: #555;
-            line-height: 2;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #10172e, #202b50, #172044);
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 70px auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 22px;
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #80bfff;
+}
+
+.subtitle {
+    color: #aab9d9;
+    font-size: 18px;
+}
+
+p {
+    line-height: 1.8;
+    color: #d4def0;
+}
+
+.tag {
+    display: inline-block;
+    padding: 9px 15px;
+    background: rgba(87,150,255,0.2);
+    border-radius: 20px;
+    margin: 5px;
+    color: #a9d1ff;
+}
+
+button {
+    background: #4e8cff;
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #76aaff;
+}
+
+footer {
+    text-align: center;
+    color: #8493b4;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+    .card {
+        padding: 24px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <div class="card">
-        <h1>Hello, World!</h1>
-        <h2>欢迎来到我的个人网站</h2>
-        <p>你好！我是一名大学生。</p>
-        <p>我正在学习英语、AI 和编程。</p>
-        <p>Welcome to my website!</p>
-    </div>
+
+<div class="container">
+
+    <section class="card">
+        <p class="subtitle">WELCOME TO MY WORLD</p>
+        <h1>Hello, I'm a Dreamer.</h1>
+        <h2>你好，欢迎来到我的个人网站。</h2>
+        <p>
+            I'm a college student who loves exploring
+            the world, learning English and discovering
+            new technologies.
+        </p>
+        <p>
+            我是一名大学生，热爱探索世界、
+            学习英语以及发现新技术。
+        </p>
+        <button onclick="alert('Nice to meet you!')">
+            Say Hello 👋
+        </button>
+    </section>
+
+    <section class="card">
+        <h2>About Me / 关于我</h2>
+        <p>
+            I believe that life is about exploring,
+            learning and experiencing new things.
+        </p>
+        <p>
+            我相信生活的意义在于不断探索、
+            学习和体验新事物。
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>My Interests / 我的兴趣</h2>
+        <span class="tag">🌍 Travel</span>
+        <span class="tag">📚 English</span>
+        <span class="tag">🤖 AI</span>
+        <span class="tag">💻 Technology</span>
+        <span class="tag">⚽ Football</span>
+    </section>
+
+    <section class="card">
+        <h2>My Goals / 我的目标</h2>
+        <p>01 — Improve my English.</p>
+        <p>02 — Learn programming.</p>
+        <p>03 — Explore the world.</p>
+        <p>04 — Become a better version of myself.</p>
+    </section>
+
+    <footer>
+        © 2026 My Personal Website
+        <p>Stay curious. Stay free. Keep moving forward.</p>
+    </footer>
+
+</div>
+
 </body>
 </html>
